@@ -3,30 +3,265 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Basic HTML tutorial page for RU i-Tech Frontend Bootcamp.">
-    <title>My First Webpage</title>
-    <!-- Inline CSS just for demonstration -->
-    <style>
-        body {
-            font-family: arial, sans-serif;
-            margin: 20px;
-            background-color: #f9f9f9;
-        }
-    </style>
+    <title>TechCareer Explorer | IT Career Paths</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <section>
-        <h2>Top 5 skills for Frontend Developers</h2>
-        <p>Frontend developers need both technical and creative skills. Here are some examples:</p>
-        <ul>
-            <li><span style="color:#4169E1;">HTML</span> — Structure and semantics</li>
-            <li>CSS — Styling and layout</li>
-            <li>JavaScript — Interactivity</li>
-            <li>Version Control — Collaboration with Git & GitHub</li>
-            <li>Communication — Working in teams effectively</li>
-        </ul>
-        <p><em>Tip:</em> The <code>&lt;div&gt;</code> element is great for grouping, while 
-        <code>&lt;span&gt;</code> is used for inline text styling.</p>
+    <!-- Header/Navigation -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-laptop-code"></i>
+                <span>TechCareer Explorer</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#careers">Career Paths</a></li>
+                    <li><a href="#resources">Resources</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Discover Your Future in Tech</h1>
+            <p>Explore exciting career opportunities for Computer Science and IT graduates. From AI to Web Development, find your perfect tech path.</p>
+        </div>
     </section>
+
+    <!-- Professions Section -->
+    <section class="professions" id="careers">
+        <div class="container">
+            <h2 class="section-title">Top 10 IT Career Paths</h2>
+            <div class="professions-grid">
+                <!-- Profession 1 -->
+                <div class="profession-card">
+                    <div class="profession-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Frontend Developer</h3>
+                    <p>Create visually appealing and interactive user interfaces using HTML, CSS, and JavaScript frameworks.</p>
+                    <div class="skills">
+                        <span class="skill-tag">HTML/CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">React</span>
+                    </div>
+                </div>
+                
+                <!-- Profession 2 -->
+                <div class="profession-card">
+                    <div class="profession-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Backend Developer</h3>
+                    <p>Build server-side logic, databases, and APIs that power web applications and services.</p>
+                    <div class="skills">
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">SQL</span>
+                    </div>
+                </div>
+                
+                <!-- Profession 3 -->
+                <div class="profession-card">
+                    <div class="profession-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Data Analyst</h3>
+                    <p>Transform raw data into meaningful insights using statistical analysis and visualization tools.</p>
+                    <div class="skills">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">Tableau</span>
+                    </div>
+                </div>
+                
+                <!-- Profession 4 -->
+                <div class="profession-card">
+                    <div class="profession-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI/ML Engineer</h3>
+                    <p>Design and implement artificial intelligence systems and machine learning models.</p>
+                    <div class="skills">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">TensorFlow</span>
+                        <span class="skill-tag">ML Algorithms</span>
+                    </div>
+                </div>
+                
+                <!-- Profession 5 -->
+                <div class="profession-card">
+                    <div class="profession-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Cybersecurity Analyst</h3>
+                    <p>Protect systems and networks from cyber threats and implement security protocols.</p>
+                    <div class="skills">
+                        <span class="skill-tag">Network Security</span>
+                        <span class="skill-tag">Ethical Hacking</span>
+                        <span class="skill-tag">Cryptography</span>
+                    </div>
+                </div>
+                
+                <!-- Profession 6 -->
+                <div class="profession-card">
+                    <div class="profession-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>Cloud Architect</h3>
+                    <p>Design and manage cloud infrastructure and services for scalable applications.</p>
+                    <div class="skills">
+                        <span class="skill-tag">AWS</span>
+                        <span class="skill-tag">Azure</span>
+                        <span class="skill-tag">Docker</span>
+                    </div>
+                </div>
+                
+                <!-- Profession 7 -->
+                <div class="profession-card">
+                    <div class="profession-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile App Developer</h3>
+                    <p>Create applications for iOS and Android platforms using native or cross-platform frameworks.</p>
+                    <div class="skills">
+                        <span class="skill-tag">Swift</span>
+                        <span class="skill-tag">Kotlin</span>
+                        <span class="skill-tag">React Native</span>
+                    </div>
+                </div>
+                
+                <!-- Profession 8 -->
+                <div class="profession-card">
+                    <div class="profession-icon">
+                        <i class="fas fa-link"></i>
+                    </div>
+                    <h3>Blockchain Developer</h3>
+                    <p>Build decentralized applications and smart contracts on blockchain platforms.</p>
+                    <div class="skills">
+                        <span class="skill-tag">Solidity</span>
+                        <span class="skill-tag">Ethereum</span>
+                        <span class="skill-tag">Smart Contracts</span>
+                    </div>
+                </div>
+                
+                <!-- Profession 9 -->
+                <div class="profession-card">
+                    <div class="profession-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Game Developer</h3>
+                    <p>Design and program interactive games for various platforms and devices.</p>
+                    <div class="skills">
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">Unity</span>
+                        <span class="skill-tag">3D Modeling</span>
+                    </div>
+                </div>
+                
+                <!-- Profession 10 -->
+                <div class="profession-card">
+                    <div class="profession-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>DevOps Engineer</h3>
+                    <p>Streamline development and operations processes through automation and CI/CD pipelines.</p>
+                    <div class="skills">
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Kubernetes</span>
+                        <span class="skill-tag">Jenkins</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter" id="resources">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated with Tech Trends</h2>
+                <p>Subscribe to our newsletter for the latest insights on IT careers, emerging technologies, and industry news.</p>
+                
+                <div class="signup-form">
+                    <form id="newsletter-form">
+                        <div class="form-group">
+                            <label for="fullname">Full Name</label>
+                            <input type="text" id="fullname" name="fullname" required placeholder="Enter your full name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required placeholder="Enter your email">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="topic">Preferred Topic</label>
+                            <select id="topic" name="topic" required>
+                                <option value="" disabled selected>Select your preferred topic</option>
+                                <option value="software">Software Development</option>
+                                <option value="ai">Artificial Intelligence</option>
+                                <option value="blockchain">Blockchain</option>
+                                <option value="robotics">Robotics</option>
+                            </select>
+                        </div>
+                        
+                        <button type="submit" class="btn">Subscribe Now</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-laptop-code"></i>
+                    <span>TechCareer Explorer</span>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <p>&copy; 2023 TechCareer Explorer. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.menu-toggle').addEventListener('click', function() {
+            document.querySelector('nav ul').classList.toggle('active');
+        });
+
+        // Form submission handling
+        document.getElementById('newsletter-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('fullname').value;
+            const topic = document.getElementById('topic').value;
+            
+            // Show success message
+            alert(`Thank you, ${name}! You've successfully subscribed to our ${topic} newsletter.`);
+            
+            // Reset form
+            this.reset();
+        });
+    </script>
 </body>
 </html>
